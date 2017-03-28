@@ -9,7 +9,7 @@ Folgende Vorraussetzungen sind für das Counter Plugin notwendig:
 - moziloCMS ab Version 2.0
 
 ## Download
-[Counter-master.zip](https://github.com/devmount-mozilo/ContentScroll/archive/master.zip) [~61 KB]
+[Counter-master.zip](https://github.com/devmount-mozilo/Counter/archive/master.zip) [~61 KB]
 
 ## Installation
 
